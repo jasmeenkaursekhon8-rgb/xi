@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCF Canada Phase 1 — Guided-Missile Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/diff@5.2.0/dist/diff.min.js"></script>
+</head>
+<body>
+  <!-- Pinned Daily Anchor Header -->
+  <header class="anchor-header">
+    <div class="anchor-top">
+      <div class="brand">
+        <span>TCF Canada — Phase 1</span>
+        <span id="dayStatusBadge" class="badge">IN PROGRESS</span>
+      </div>
+      <div class="header-controls">
+        <select id="daySelect" aria-label="Select Day"></select>
+        <a href="bluebook.html" class="btn primary">Blue Book Manual</a>
+        <button id="exportBtn" title="Export Backup JSON">Export JSON</button>
+        <button id="importBtn" title="Import Backup JSON">Import JSON</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" />
+      </div>
+    </div>
+    <div class="anchor-strip">
+      <div>
+        <div class="anchor-label" id="anchorUnit">Unit 1 — Day A</div>
+        <div id="anchorGrammar" style="margin-top:3px;font-weight:600;">Loading...</div>
+      </div>
+      <div>
+        <div class="anchor-label">Target Connectors</div>
+        <div class="pill-list" id="anchorConnectors"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Main Navigation Tabs -->
+    <nav class="tabs" id="mainTabs">
+      <button class="tab-btn active" data-tab="h1">Hour 1: Grammar (60m)</button>
+      <button class="tab-btn" data-tab="h2">Hour 2: Listening (60m)</button>
+      <button class="tab-btn" data-tab="h3">Hour 3: Writing (60m)</button>
+      <button class="tab-btn" data-tab="h4">Hour 4: Speaking (90m)</button>
+      <button class="tab-btn" data-tab="h5">Hour 5: Lock-In (45m)</button>
+      <button class="tab-btn" data-tab="fc">Flashcards JSON</button>
+    </nav>
+
+    <!-- Global Sub-Block Timer Bar -->
+    <section class="timer-bar" id="timerBar">
+      <div>
+        <div class="anchor-label" id="timerTaskName">Select a step below to start</div>
+        <div class="timer-display" id="timerDisplay">15:00</div>
+      </div>
+      <div class="header-controls">
+        <button class="primary" id="timerStartBtn">Start</button>
+        <button id="timerPauseBtn">Pause</button>
+        <button id="timerResetBtn">Reset</button>
+      </div>
+    </section>
+
+    <!-- HOUR 1: GRAMMAR -->
+    <section id="tab-h1" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Hour 1: Grammar Mechanics <span class="badge">6:00 – 7:00 AM</span></h2>
+          <ul class="step-list" id="steps-h1"></ul>
+          <h3>Today's Core Vocabulary</h3>
+          <div class="pill-list" id="h1Vocab"></div>
+        </div>
+        <div class="card">
+          <h2>Forced Production Scratchpad (10 Sentences)</h2>
+          <textarea id="h1Notes" rows="12" placeholder="Write your 10 original French sentences here (no dictionary)..."></textarea>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;">
+            <span class="anchor-label">Auto-saved to localStorage per day</span>
+            <a href="bluebook.html#prompts" class="btn">Open AI Prompts</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOUR 2: LISTENING -->
+    <section id="tab-h2" class="tab-panel" style="display:none">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Hour 2: Intensive Listening <span class="badge">7:00 – 8:00 AM</span></h2>
+          <p style="font-size:0.88rem;color:var(--muted);margin-bottom:10px;">
+            <strong>Assigned Audio:</strong> <span id="h2AudioSource"></span>
+          </p>
+          <ul class="step-list" id="steps-h2"></ul>
+          <h3>Chunked Audio Engine</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center;">
+            <input type="file" id="audioFileInput" accept="audio/*" />
+          </div>
+          <audio id="audioPlayer" controls style="width:100%;margin-bottom:10px;"></audio>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <label style="font-size:0.82rem;">Play (s): <input type="number" id="chunkPlaySec" value="7" min="3" max="30" style="width:60px;" /></label>
+            <label style="font-size:0.82rem;">Pause (s): <input type="number" id="chunkPauseSec" value="13" min="3" max="45" style="width:60px;" /></label>
+            <button class="primary" id="chunkStartBtn">Start Chunk Loop</button>
+            <button id="chunkStopBtn">Stop Loop</button>
+          </div>
+          <div id="chunkStatus" style="margin-top:8px;font-size:0.82rem;color:var(--accent);">Idle</div>
+        </div>
+
+        <div class="card">
+          <h2>Dictation & Diff-Checker Autopsy</h2>
+          <label class="anchor-label">1. Your Dictation (Transcript Locked During 20m Block)</label>
+          <textarea id="h2Dictation" rows="6" placeholder="Type word-for-word what you hear..."></textarea>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;">
+            <label class="anchor-label">2. Official Transcript <span id="transcriptLockBadge" class="badge red">LOCKED</span></label>
+            <button id="toggleLockBtn" style="font-size:0.75rem;">Unlock Transcript</button>
+          </div>
+          <textarea id="h2Transcript" rows="5" placeholder="Paste official French transcript here BEFORE starting (it hides when locked)..." style="margin-top:6px;"></textarea>
+
+          <div style="margin-top:10px;display:flex;gap:10px;align-items:center;">
+            <button class="primary" id="runDiffBtn">Run Word Diff</button>
+            <span id="diffScore" class="badge green" style="display:none;">Accuracy: 0%</span>
+          </div>
+          <div id="diffOutput" class="diff-box" style="margin-top:10px;">Diff results will appear here...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOUR 3: WRITING -->
+    <section id="tab-h3" class="tab-panel" style="display:none">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Hour 3: Structured Writing <span class="badge">8:00 – 9:00 AM</span></h2>
+          <ul class="step-list" id="steps-h3"></ul>
+          <h3>Today's Title-Only Prompt</h3>
+          <div class="prompt-block" id="h3PromptBox"></div>
+        </div>
+
+        <div class="card">
+          <h2>
+            Hard Word-Count Editor
+            <span id="wcBadge" class="wc-badge">0 words</span>
+          </h2>
+          <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px;">
+            <label class="anchor-label">Target Window:</label>
+            <select id="wcMode">
+              <option value="60-120">Task 1 (60 – 120 words)</option>
+              <option value="120-150">Task 2 (120 – 150 words)</option>
+              <option value="120-180">Task 3 (120 – 180 words)</option>
+            </select>
+          </div>
+          <textarea id="h3Editor" rows="13" placeholder="Write your timed French response here. Counter turns GREEN only inside the exact TCF window..."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOUR 4: SPEAKING -->
+    <section id="tab-h4" class="tab-panel" style="display:none">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Hour 4: Speaking & Retrieval <span class="badge">10:00 – 11:30 AM</span></h2>
+          <p style="font-size:0.88rem;margin-bottom:6px;"><strong>Topic:</strong> <span id="h4Topic"></span></p>
+          <p style="font-size:0.88rem;color:#e3b341;margin-bottom:10px;"><strong>Cold-Start 30m Prompt:</strong> <span id="h4ColdPrompt"></span></p>
+          <ul class="step-list" id="steps-h4"></ul>
+        </div>
+
+        <div class="card">
+          <h2>Voice Recorder (Attempt 1 & 2)</h2>
+          <div style="display:flex;gap:8px;margin-bottom:10px;">
+            <button class="danger" id="recStartBtn">Start Recording</button>
+            <button id="recStopBtn" disabled>Stop Recording</button>
+          </div>
+          <div id="recStatus" style="font-size:0.82rem;color:var(--muted);margin-bottom:10px;">Ready to record.</div>
+          <div id="recordingsList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px;"></div>
+
+          <h3>TTS Shadowing Engine (AI Upgraded Text)</h3>
+          <textarea id="h4TtsText" rows="6" placeholder="Paste the AI's upgraded B1/B2 French text here to shadow..."></textarea>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center;">
+            <select id="ttsSpeed">
+              <option value="0.85">0.85x (Clear)</option>
+              <option value="1.0" selected>1.0x (Native)</option>
+              <option value="1.15">1.15x (Fast)</option>
+            </select>
+            <button class="primary" id="ttsPlayBtn">Speak (fr-FR)</button>
+            <button id="ttsStopBtn">Stop TTS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOUR 5: LOCK-IN & CLEARANCE -->
+    <section id="tab-h5" class="tab-panel" style="display:none">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Hour 5: Nightly Lock-In <span class="badge">8:00 – 8:45 PM</span></h2>
+          <ul class="step-list" id="steps-h5"></ul>
+          <h3>5-Point Daily Clearance Gate (8:45 PM)</h3>
+          <div id="clearanceChecks"></div>
+        </div>
+
+        <div class="card">
+          <h2>Running Error Log (Top 3 Mistakes Today)</h2>
+          <textarea id="h5ErrorLog" rows="12" placeholder="Log today's top 3 recurring grammar, pronunciation, or spelling mistakes..."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLASHCARDS TAB -->
+    <section id="tab-fc" class="tab-panel" style="display:none">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Vocalized Cloze Flashcards <span id="fcCountBadge" class="badge">0 cards</span></h2>
+          <div id="fcStage" class="fc-card">
+            <div class="fc-front" id="fcFront">No flashcards yet. Paste JSON on the right to add cards.</div>
+            <div class="fc-back" id="fcBack" style="display:none;"></div>
+            <div class="fc-note" id="fcNote" style="display:none;"></div>
+          </div>
+          <div style="display:flex;justify-content:center;gap:10px;margin-top:14px;">
+            <button id="fcFlipBtn">Show Answer</button>
+            <button class="danger" id="fcAgainBtn">Repeat</button>
+            <button class="success" id="fcGoodBtn">Got It (Spoken Out Loud)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Import JSON Flashcards</h2>
+          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:8px;">
+            Paste raw JSON array generated by AI (see Blue Book for exact prompt).
+          </p>
+          <textarea id="fcJsonInput" rows="10" placeholder='[{"front_cloze":"Chaque matin, nous ___ (prendre) le bus.","back_answer":"prenons","full_sentence":"Chaque matin, nous prenons le bus.","note":"Drop d in nous/vous/ils."}]'></textarea>
+          <div style="display:flex;gap:8px;margin-top:10px;">
+            <button class="primary" id="fcAddBtn">Append JSON Cards</button>
+            <button class="danger" id="fcClearBtn">Clear All Cards</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

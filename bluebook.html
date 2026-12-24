@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Blue Book — TCF Canada System Manual</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="anchor-header">
+    <div class="anchor-top" style="margin-bottom:0;">
+      <div class="brand">
+        <span>THE BLUE BOOK</span>
+        <span class="badge">TCF Canada Operations Manual</span>
+      </div>
+      <div class="header-controls">
+        <a href="index.html" class="btn primary">← Back to Dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="bb-nav">
+      <a href="#architecture" class="btn">1. System Architecture</a>
+      <a href="#loop" class="btn">2. The 5-Hour Chain</a>
+      <a href="#gates" class="btn">3. 3-Tier Clearance Gates</a>
+      <a href="#audio" class="btn">4. Audio Bank</a>
+      <a href="#prompts" class="btn">5. Master AI Prompts</a>
+      <a href="#reallocation" class="btn">6. Phase 2 Re-Allocation</a>
+    </nav>
+
+    <section id="architecture" class="card">
+      <h2>1. How Everything Weaves Together</h2>
+      <p>This system is designed to take you from <strong>Active A1 (20.5/110 Diagnostic)</strong> to <strong>Stable B2 / NCLC 7+</strong> (Listening ≥ 458, Reading ≥ 453, Writing ≥ 10/20, Speaking ≥ 10/20) over <strong>4 Phases (48 Units)</strong>.</p>
+      <p style="margin-top:8px;">Nothing is studied in isolation. Every single day runs a <strong>Chained Retrieval Loop</strong>: the grammar rule you drill in <strong>Hour 1</strong> is forced into your writing in <strong>Hour 3</strong>, spoken under pressure in <strong>Hour 4</strong>, and locked into auditory memory in <strong>Hour 5</strong>. Reading is handled strictly through Weekend Mocks and Hour 4's 10-minute input.</p>
+      <table>
+        <thead><tr><th>Phase</th><th>Timeline</th><th>Target Jump</th><th>Core Shift</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Phase 1</strong></td><td>Month 1 (Units 1–12)</td><td>A1 → Solid A2</td><td>Kill basic verb, <em>il est</em>, negation, and past-tense leaks. English-to-French constraints active in Hour 3.</td></tr>
+          <tr><td><strong>Phase 2</strong></td><td>Month 2 (Units 13–24)</td><td>A2 → Solid B1</td><td>Retire English prompts in Hour 3. Unlock <strong>Speaking Task 2</strong> (roleplay questions) in Hour 4.</td></tr>
+          <tr><td><strong>Phase 3</strong></td><td>Month 3 (Units 25–36)</td><td>B1 → Borderline B2</td><td>Unlock <strong>Writing Task 3</strong> (120–180w synthesis). Subjonctif, B2 connectors, Discours Indirect.</td></tr>
+          <tr><td><strong>Phase 4</strong></td><td>Month 4 (Units 37–48)</td><td>Stable NCLC 7–8</td><td>Hour 1 becomes Error-Log Surgery. Full 3-task Writing sprints & Task 1+2+3 Speaking simulations.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="loop" class="card">
+      <h2>2. The 5-Hour Daily Chain (Phase 1)</h2>
+      <table>
+        <thead><tr><th>Block</th><th>Time</th><th>Exact Micro-Sequence</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Hour 1: Grammar</strong></td><td>6:00 – 7:00 AM (60m)</td><td>15m Single-Rule Ingestion → 20m Mechanical Drills (20 Qs) → 15m 10 Original Sentences → 10m AI Audit & JSON Push.</td></tr>
+          <tr><td><strong>Hour 2: Listening</strong></td><td>7:00 – 8:00 AM (60m)</td><td>20m Auto-Chunked Dictation (7s play / 13s pause, transcript locked) → 10m Re-Listen → 20m Diff-Checker Autopsy → 10m Push 7–8 Phrases to JSON.</td></tr>
+          <tr><td><strong>Hour 3: Writing</strong></td><td>8:00 – 9:00 AM (60m)</td><td>10m AI Mini-Lesson → 20m English-to-French Constraint Drill (8 Qs) → 10m AI Review → 20m Title-Only Timed Write (Green Word-Count Window).</td></tr>
+          <tr><td><strong>Hour 4: Speaking</strong></td><td>10:00 – 11:30 AM (90m)</td><td>60m Core Loop (10m Input → 5m Cheat Sheet → 3m Outline → 3m Rec 1 → 4m Listen → 5m AI Upgrade → 15m TTS Shadow 2x + Out-Loud 3x → 1m Reset → 4m Rec 2 → 5m AI Check → 5m JSON) + <strong>30m Cold-Start Task 3 Drill</strong>.</td></tr>
+          <tr><td><strong>Hour 5: Lock-In</strong></td><td>8:00 – 8:45 PM (45m)</td><td>20m Vocalized JSON Flashcards (spoken out loud) → 15m Read Aloud Hour 3 Write & Hour 2 Notes → 10m Error Log & 5-Point Clearance Gate.</td></tr>
+          <tr><td><strong>Weekend Extra</strong></td><td>Sat & Sun (4.5h)</td><td><strong>Saturday PM:</strong> 1h iTalki Tutor + 3.5h Reading/Listening Mock & Autopsy.<br><strong>Sunday:</strong> Weekly Clearance Gate + Error-Log Surgery. <strong>Every 2nd Sunday PM (3:00–6:00 PM) is MANDATORY RECOVERY (OFF).</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="gates" class="card">
+      <h2>3. The 3-Tier Clearance System (Pass/Fail Rules)</h2>
+      <h3>Tier 1: Daily Clearance Gate (8:45 PM)</h3>
+      <p>Check all 5 boxes in Hour 5. If you fail any box, log it and repeat that unit's grammar/writing target the next morning before advancing.</p>
+      <h3>Tier 2: Weekly Clearance Gate (Every Sunday)</h3>
+      <p>60-minute AI-generated exam covering the week's 3 units. Pass thresholds: <strong>≥ 85% (22/25)</strong> on grammar/conjugation, <strong>≥ 75%</strong> on 90-sec unseen dictation diff, <strong>≤ 2 critical A1 errors</strong> on unseen timed Writing inside the word window, and <strong>2.5-min cold Task 3</strong> with no pause > 4 seconds.</p>
+      <h3>Tier 3: End-of-Phase 1 Mega Exam (Day 27)</h3>
+      <p>100% AI-generated unseen exam (Listening 30m, Reading 35m, Writing 45m, Speaking 15m). Pass threshold: <strong>≥ 75% overall</strong>, no single skill below <strong>70%</strong>, and <strong>≥ 90%</strong> on Present, Passé Composé, Imparfait, and Futur Simple.</p>
+    </section>
+
+    <section id="audio" class="card">
+      <h2>4. Assigned Free Audio Resource Bank</h2>
+      <table>
+        <thead><tr><th>Phase</th><th>Assigned Channels / Shows</th><th>Decoding Focus</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Phase 1</strong> (Units 1–12)</td><td>Units 1–6: <em>French Comprehensible Input</em> (A2) & <em>InnerFrench</em> (Ep. 1–25)<br>Units 7–12: <em>RFI — Journal en français facile</em> (0.9x → 1.0x)</td><td>Word boundaries, silent endings (-ent, -s, -t), basic liaisons.</td></tr>
+          <tr><td><strong>Phase 2</strong> (Units 13–24)</td><td><em>InnerFrench</em> (Ep. 40+), <em>Easy French</em> (street interviews), <em>Radio-Canada / ICI Télé</em></td><td>Dropped <em>ne</em>, fast contractions (<em>chuis, y a</em>), pronoun contractions.</td></tr>
+          <tr><td><strong>Phase 3</strong> (Units 25–36)</td><td><em>HugoDécrypte</em>, <em>France Inter</em> opinion clips, TCF Listening banks</td><td>High-speed argumentation, implied opinions, register shifts.</td></tr>
+          <tr><td><strong>Phase 4</strong> (Units 37–48)</td><td>Unseen <em>Radio-Canada OHdio</em> debates, <em>France Culture</em>, unseen TCF mocks</td><td>Zero-hesitation single-play exam comprehension.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="prompts" class="card">
+      <h2>5. Master AI Prompt Pack (One-Click Copy)</h2>
+
+      <h3>Hour 1 — Grammar Rule (0:00–0:15)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>Explain today's French grammar rule: [INSERT RULE]. Keep it sharp, zero fluff. Give me the exact conjugation/syntax table, the top 3 traps A1/A2 learners fall into, and 5 clean B1-level example sentences.</div>
+
+      <h3>Hour 1 — 20 Rapid-Fire Drills (0:15–0:35)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>Generate 20 rapid-fire fill-in-the-blank and sentence-transformation drills testing ONLY [INSERT RULE]. Do not show the answers yet. Wait for my numbered answers, then grade them strictly out of 20 and flag any error.</div>
+
+      <h3>Hour 3 — Writing Mini-Lesson (0:00–0:10)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>You are a strict TCF Canada Writing coach. Today's topic is [INSERT TOPIC] and today's grammar rule is [INSERT RULE]. Give me: 1) 4 high-impact connectors with exact grammar triggers, 2) 6 essential topic collocations (verb + noun), 3) One 3-sentence model combining the rule and 2 connectors. Concise bullets only.</div>
+
+      <h3>Hour 3 — Forced-Constraint Translation (0:10–0:30)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>Give me 8 idiomatic English sentences one by one (wait for my answer before sending the next). Each must relate to [INSERT TOPIC] and force me to use [INSERT RULE] plus one required connector that you flash with the prompt. Give a 1-line brutal correction after each.</div>
+
+      <h3>Hour 4 — Speaking Audio Upgrade (0:25–0:30)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>Listen to my French audio. Keep my exact ideas, fix all grammar/verb/pronunciation mistakes, and rewrite it into natural, spoken B1/B2 French (150–180 words) using clean connectors. Output ONLY the clean French text so I can shadow it.</div>
+
+      <h3>JSON Flashcard Generator (End of Hours 1, 2, 4)</h3>
+      <div class="prompt-block"><button class="copy-btn" onclick="copyPrompt(this)">Copy</button>Convert these French phrases/mistakes into a valid JSON array matching this exact schema: [{"front_cloze": "...", "back_answer": "...", "full_sentence": "...", "note": "..."}]. Mask the key verb or connector in front_cloze with ___. Output raw JSON only.</div>
+    </section>
+
+    <section id="reallocation" class="card">
+      <h2>6. Day 28: Phase 2 Time Re-Allocation Matrix</h2>
+      <table>
+        <thead><tr><th>Mega Exam Result</th><th>Action for Phase 2</th></tr></thead>
+        <tbody>
+          <tr><td><strong>All 4 skills ≥ 75%</strong></td><td>Proceed to Phase 2 standard split. Retire English prompts in Hour 3. Unlock Speaking Task 2 in last 30m of Hour 4.</td></tr>
+          <tr><td><strong>Writing &lt; 70%</strong></td><td>Borrow 15m from Hour 2 & 15m from Hour 4 → expand Hour 3 Writing to 90m for 2 weeks. Keep English constraints 2 more weeks.</td></tr>
+          <tr><td><strong>Listening &lt; 70%</strong></td><td>Keep RFI (1.0x) for Units 13–15 instead of jumping to Easy French; add 15m dictation review to Hour 5.</td></tr>
+          <tr><td><strong>Speaking &lt; 70%</strong></td><td>Delay Speaking Task 2 by 2 weeks; keep full 30m Cold-Start Task 3 drill in Hour 4.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    function copyPrompt(btn) {
+      const text = btn.parentElement.innerText.replace("Copy", "").trim();
+      navigator.clipboard.writeText(text);
+      btn.textContent = "Copied!";
+      setTimeout(() => btn.textContent = "Copy", 1500);
+    }
+  </script>
+</body>
+</html>

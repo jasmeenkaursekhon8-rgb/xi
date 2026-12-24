@@ -1,0 +1,931 @@
+[
+  {
+    "day": "D01",
+    "week": 1,
+    "unit": "Unit 1 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Regular Verbs (-er, -ir, -re) + être & avoir (Présent). Fix plural endings (-ons, -ez, -ent). Eliminate 'nous prendons / collègues finis'.",
+    "connectors": [
+      "D'abord",
+      "Ensuite",
+      "Enfin",
+      "En général"
+    ],
+    "vocab": [
+      "routine quotidienne",
+      "se lever tôt",
+      "gérer son temps",
+      "emploi du temps",
+      "ponctuel",
+      "consacrer du temps à",
+      "habituellement",
+      "équilibrer"
+    ],
+    "audio_source": "French Comprehensible Input (YouTube — A2 Daily Life, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Écrivez un message à un ami pour décrire votre semaine habituelle et expliquer comment vous gérez votre temps."
+    },
+    "speaking_topic": "La routine quotidienne et la gestion du temps",
+    "cold_start_prompt": "Pensez-vous qu'avoir une routine stricte est bon pour la productivité ?"
+  },
+  {
+    "day": "D02",
+    "week": 1,
+    "unit": "Unit 1 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Speed-drill: 20 mixed regular verbs + être/avoir in 10 min. Zero plural-ending errors.",
+    "connectors": [
+      "D'abord",
+      "Ensuite",
+      "Enfin",
+      "En général"
+    ],
+    "vocab": [
+      "routine quotidienne",
+      "se lever tôt",
+      "gérer son temps",
+      "emploi du temps",
+      "ponctuel",
+      "consacrer du temps à",
+      "habituellement",
+      "équilibrer"
+    ],
+    "audio_source": "French Comprehensible Input (YouTube — A2 Daily Life, Clip 2)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Écrivez à un collègue pour lui expliquer votre organisation quotidienne et lui proposer un créneau pour une réunion."
+    },
+    "speaking_topic": "L'organisation du temps libre vs. le travail",
+    "cold_start_prompt": "Faut-il planifier chaque heure de sa journée ou laisser place à l'imprévu ?"
+  },
+  {
+    "day": "D03",
+    "week": 1,
+    "unit": "Unit 2 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Irregulars I (Présent): aller, faire, prendre, venir, voir, mettre. Eliminate 'je ne va pas'.",
+    "connectors": [
+      "Parce que",
+      "Car",
+      "Donc",
+      "C'est pourquoi"
+    ],
+    "vocab": [
+      "transports en commun",
+      "embouteillage",
+      "trajet quotidien",
+      "gagner du temps",
+      "abonnement",
+      "déplacement",
+      "retard",
+      "réseau"
+    ],
+    "audio_source": "French Comprehensible Input (YouTube — A2 City & Transport)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Vous êtes en retard à un dîner chez un ami à cause des transports. Écrivez-lui un message pour expliquer la situation."
+    },
+    "speaking_topic": "Les déplacements quotidiens et les transports en ville",
+    "cold_start_prompt": "Les transports en commun sont-ils préférables à la voiture personnelle ?"
+  },
+  {
+    "day": "D04",
+    "week": 1,
+    "unit": "Unit 2 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Mixed Speed Drill: Unit 1 + Unit 2 irregulars (aller, faire, prendre, venir, voir, mettre).",
+    "connectors": [
+      "Parce que",
+      "Car",
+      "Donc",
+      "C'est pourquoi"
+    ],
+    "vocab": [
+      "transports en commun",
+      "embouteillage",
+      "trajet quotidien",
+      "gagner du temps",
+      "abonnement",
+      "déplacement",
+      "retard",
+      "réseau"
+    ],
+    "audio_source": "French Comprehensible Input (YouTube — A2 City & Transport, Clip 2)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Un ami vient vous rendre visite dans votre ville. Expliquez-lui quel transport prendre depuis la gare pour venir chez vous."
+    },
+    "speaking_topic": "La mobilité urbaine et les embouteillages",
+    "cold_start_prompt": "Les transports en commun devraient-ils être gratuits pour tous les habitants ?"
+  },
+  {
+    "day": "D05",
+    "week": 1,
+    "unit": "Unit 3 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Modals & Mental Irregulars II: pouvoir, vouloir, devoir, savoir, connaître, falloir. Contrast savoir (+ inf/fact) vs. connaître (+ noun/person).",
+    "connectors": [
+      "Pourtant",
+      "Mais",
+      "Par contre",
+      "Il faut + inf."
+    ],
+    "vocab": [
+      "compétence",
+      "poste",
+      "candidature",
+      "poser sa candidature",
+      "entretien d'embauche",
+      "horaire",
+      "collègues",
+      "télétravail",
+      "salaire"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 1–5, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Écrivez un courriel à un collègue pour lui demander de l'aide sur un dossier urgent avant midi."
+    },
+    "speaking_topic": "Le monde du travail et les compétences professionnelles",
+    "cold_start_prompt": "Qu'est-ce qui fait un bon environnement de travail selon vous ?"
+  },
+  {
+    "day": "D06",
+    "week": 1,
+    "unit": "Unit 3 — Day B + Weekend Mock",
+    "is_weekend": true,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Combined 15-verb Present Tense Speed Drill (Units 1–3). 100% accuracy on savoir vs. connaître.",
+    "connectors": [
+      "Pourtant",
+      "Mais",
+      "Par contre",
+      "Il faut + inf."
+    ],
+    "vocab": [
+      "compétence",
+      "poste",
+      "candidature",
+      "poser sa candidature",
+      "entretien d'embauche",
+      "horaire",
+      "collègues",
+      "télétravail",
+      "salaire"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 6–10, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Votre responsable vous propose un changement d'horaire. Refusez poliment et expliquez vos raisons."
+    },
+    "speaking_topic": "Le salaire vs. l'ambiance de travail",
+    "cold_start_prompt": "Vaut-il mieux avoir un salaire élevé ou des horaires flexibles ? [SAT PM: 1h iTalki + 3.5h Reading/Listening Mock]"
+  },
+  {
+    "day": "D07",
+    "week": 1,
+    "unit": "WEEK 1 CLEARANCE GATE",
+    "is_weekend": true,
+    "is_gate": true,
+    "recovery_pm": false,
+    "grammar_rule": "WEEK 1 GATE: 25-Q Present Tense Test (≥90%), 90s unseen dictation (≥75%), unseen Task 1 (60-120w), 2.5m cold Task 3.",
+    "connectors": [
+      "D'abord",
+      "Parce que",
+      "Donc",
+      "Pourtant"
+    ],
+    "vocab": [
+      "Review all Week 1 JSON Flashcards (Units 1–3)"
+    ],
+    "audio_source": "Unseen 90-sec clip from French Comprehensible Input / InnerFrench (Ep. 1-10)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "GATE EXAM: Unseen Task 1 prompt generated by AI covering Daily Routine, Transport, or Work."
+    },
+    "speaking_topic": "Week 1 Gate Monologue (2.5 min cold)",
+    "cold_start_prompt": "GATE EXAM: Unseen Week 1 Task 3 prompt. [SUN PM: Error-Log Surgery + Next-Week Prep]"
+  },
+  {
+    "day": "D08",
+    "week": 2,
+    "unit": "Unit 4 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Il y a vs. C'est vs. Il est. Hard rule: existence (il y a), noun ID (c'est un...), adjective (il est + adj). Eliminate 'il est un risque'.",
+    "connectors": [
+      "En effet",
+      "Par exemple",
+      "Notamment",
+      "En fait"
+    ],
+    "vocab": [
+      "logement",
+      "appartement",
+      "loyer",
+      "propriétaire",
+      "locataire",
+      "quartier périphérique",
+      "coût de la vie",
+      "déménager",
+      "bail"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 11–13, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Vous venez de déménager. Écrivez à un ami pour décrire votre nouvel appartement et votre quartier."
+    },
+    "speaking_topic": "Le logement et le coût de la vie en ville",
+    "cold_start_prompt": "Est-il préférable de louer ou d'acheter son logement aujourd'hui ?"
+  },
+  {
+    "day": "D09",
+    "week": 2,
+    "unit": "Unit 4 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Error-Correction Drill: Fix 15 broken 'il est' sentences. Zero 'il est' for 'il y a / c'est'.",
+    "connectors": [
+      "En effet",
+      "Par exemple",
+      "Notamment",
+      "En fait"
+    ],
+    "vocab": [
+      "logement",
+      "appartement",
+      "loyer",
+      "propriétaire",
+      "locataire",
+      "quartier périphérique",
+      "coût de la vie",
+      "déménager",
+      "bail"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 14–15, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Écrivez un message formel à votre propriétaire pour signaler un problème de chauffage dans votre appartement."
+    },
+    "speaking_topic": "Vivre en centre-ville vs. en banlieue",
+    "cold_start_prompt": "Vaut-il mieux habiter dans un petit appartement en centre-ville ou une grande maison en périphérie ?"
+  },
+  {
+    "day": "D10",
+    "week": 2,
+    "unit": "Unit 5 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Full Negation Architecture: ne... pas, plus, jamais, rien, personne. Eliminate 'ne... pas personne'.",
+    "connectors": [
+      "Cependant",
+      "Toutefois",
+      "Ni... ni",
+      "Sans + inf."
+    ],
+    "vocab": [
+      "écran",
+      "réseaux sociaux",
+      "concentration",
+      "dépendance",
+      "vie privée",
+      "données personnelles",
+      "outil numérique",
+      "se déconnecter"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 16–18, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Écrivez un article de blog pour partager vos conseils afin de réduire le temps passé sur son téléphone."
+    },
+    "speaking_topic": "La technologie et la dépendance aux écrans",
+    "cold_start_prompt": "Faut-il interdire les téléphones portables dans les écoles ?"
+  },
+  {
+    "day": "D11",
+    "week": 2,
+    "unit": "Unit 5 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Transformation Drill: Convert 20 positive sentences into complex negatives (ne...rien, personne, plus, jamais).",
+    "connectors": [
+      "Cependant",
+      "Toutefois",
+      "Ni... ni",
+      "Sans + inf."
+    ],
+    "vocab": [
+      "écran",
+      "réseaux sociaux",
+      "concentration",
+      "dépendance",
+      "vie privée",
+      "données personnelles",
+      "outil numérique",
+      "se déconnecter"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 19–20, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Rédigez un texte sur un forum pour expliquer les avantages et les risques des réseaux sociaux pour les jeunes."
+    },
+    "speaking_topic": "Les réseaux sociaux et la vie privée",
+    "cold_start_prompt": "Les réseaux sociaux isolent-ils les gens ou les rapprochent-ils ?"
+  },
+  {
+    "day": "D12",
+    "week": 2,
+    "unit": "Unit 6 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Articles, Quantity & Partitives: du/de la/des → 'de' after negation (pas de) & quantity (beaucoup de, peu de, trop de). Eliminate 'beaucoup des'.",
+    "connectors": [
+      "De plus",
+      "En outre",
+      "Aussi",
+      "Également"
+    ],
+    "vocab": [
+      "alimentation équilibrée",
+      "santé",
+      "stress",
+      "sommeil",
+      "activité physique",
+      "habitude",
+      "effets secondaires",
+      "médecin",
+      "fatigue"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 21–23, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Écrivez un article pour un magazine local donnant des conseils pratiques pour rester en bonne santé malgré un emploi du temps chargé."
+    },
+    "speaking_topic": "La santé, le sport et l'alimentation",
+    "cold_start_prompt": "Manger sainement coûte-t-il trop cher aujourd'hui ?"
+  },
+  {
+    "day": "D13",
+    "week": 2,
+    "unit": "Unit 6 — Day B + Weekend Mock",
+    "is_weekend": true,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Combined Week 2 Drill (Units 4–6): il y a/c'est, complex negation, and quantity 'de'.",
+    "connectors": [
+      "De plus",
+      "En outre",
+      "Cependant",
+      "En effet"
+    ],
+    "vocab": [
+      "alimentation équilibrée",
+      "santé",
+      "stress",
+      "sommeil",
+      "activité physique",
+      "habitude",
+      "effets secondaires",
+      "médecin",
+      "fatigue"
+    ],
+    "audio_source": "InnerFrench Podcast (Ep. 24–25, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Un collègue souffre de stress et dort mal. Écrivez un article de conseils sur la gestion du stress au travail."
+    },
+    "speaking_topic": "Le stress moderne et le sommeil",
+    "cold_start_prompt": "Les entreprises devraient-elles offrir des séances de sport gratuites à leurs employés ? [SAT PM: 1h iTalki + 3.5h Mock]"
+  },
+  {
+    "day": "D14",
+    "week": 2,
+    "unit": "WEEK 2 CLEARANCE GATE + RECOVERY",
+    "is_weekend": true,
+    "is_gate": true,
+    "recovery_pm": true,
+    "grammar_rule": "WEEK 2 GATE: Zero 'il est / beaucoup des' errors in unseen 135-word Task 2; ≥85% on negation/article drills.",
+    "connectors": [
+      "En effet",
+      "Cependant",
+      "De plus",
+      "Notamment"
+    ],
+    "vocab": [
+      "Review all Week 2 JSON Flashcards (Units 4–6)"
+    ],
+    "audio_source": "Unseen 90-sec clip from InnerFrench (Ep. 11–25)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "GATE EXAM: Unseen Task 2 prompt generated by AI covering Housing, Tech, or Health."
+    },
+    "speaking_topic": "Week 2 Gate Monologue (2.5 min cold)",
+    "cold_start_prompt": "GATE EXAM: Unseen Week 2 Task 3 prompt. [SUN PM 3:00–6:00 PM: MANDATORY RECOVERY BLOCK — OFF]"
+  },
+  {
+    "day": "D15",
+    "week": 3,
+    "unit": "Unit 7 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Passé Composé with avoir + 15 Irregular Past Participles (fait, pris, vu, mis, eu, été, pu, dû, voulu, su, compris, écrit, dit). Eliminate 'j'ai acheter'.",
+    "connectors": [
+      "Hier",
+      "La semaine dernière",
+      "D'abord",
+      "Puis",
+      "Finalement"
+    ],
+    "vocab": [
+      "commande",
+      "livraison",
+      "endommagé",
+      "remboursement",
+      "échange",
+      "service client",
+      "facture",
+      "retard",
+      "résoudre un problème"
+    ],
+    "audio_source": "RFI — Journal en français facile (0.9x speed, 3-4 min clip)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Vous avez commandé un ordinateur en ligne, mais il est arrivé endommagé. Écrivez au service client pour demander un échange ou un remboursement."
+    },
+    "speaking_topic": "Les achats en ligne et le service client",
+    "cold_start_prompt": "Les achats en ligne menacent-ils la survie des commerces locaux ?"
+  },
+  {
+    "day": "D16",
+    "week": 3,
+    "unit": "Unit 7 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Rapid-Fire Present → Passé Composé conversion (avoir + irregular participles).",
+    "connectors": [
+      "Hier",
+      "La semaine dernière",
+      "D'abord",
+      "Puis",
+      "Finalement"
+    ],
+    "vocab": [
+      "commande",
+      "livraison",
+      "endommagé",
+      "remboursement",
+      "échange",
+      "service client",
+      "facture",
+      "retard",
+      "résoudre un problème"
+    ],
+    "audio_source": "RFI — Journal en français facile (0.9x speed, Clip 2)",
+    "writing_task": {
+      "type": "Task 1",
+      "min_words": 60,
+      "max_words": 120,
+      "prompt": "Vous avez reçu une facture avec une erreur de montant. Écrivez un courriel formel pour demander une correction."
+    },
+    "speaking_topic": "La consommation responsable",
+    "cold_start_prompt": "Achetons-nous trop de choses inutiles à cause de la publicité ?"
+  },
+  {
+    "day": "D17",
+    "week": 3,
+    "unit": "Unit 8 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Passé Composé with être (DR MRS VANDERTRAMP) & Reflexive Verbs (se réveiller, se lever, se souvenir de, s'inscrire) + Agreement.",
+    "connectors": [
+      "Tout à coup",
+      "Soudain",
+      "Heureusement",
+      "Malheureusement"
+    ],
+    "vocab": [
+      "souvenir (memory)",
+      "voyage",
+      "séjour",
+      "vol annulé",
+      "grève",
+      "hébergement",
+      "découvrir",
+      "expérience marquante",
+      "imprévu"
+    ],
+    "audio_source": "RFI — Journal en français facile (0.9x speed, Clip 3)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Racontez sur un blog de voyage un séjour marquant ou un imprévu que vous avez vécu pendant vos vacances."
+    },
+    "speaking_topic": "Les voyages et les expériences culturelles",
+    "cold_start_prompt": "Voyager rend-il vraiment les gens plus ouverts d'esprit ?"
+  },
+  {
+    "day": "D18",
+    "week": 3,
+    "unit": "Unit 8 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Mixed avoir vs. être Passé Composé drill. Correct use of 'souvenir' (memory).",
+    "connectors": [
+      "Tout à coup",
+      "Soudain",
+      "Heureusement",
+      "Malheureusement"
+    ],
+    "vocab": [
+      "souvenir (memory)",
+      "voyage",
+      "séjour",
+      "vol annulé",
+      "grève",
+      "hébergement",
+      "découvrir",
+      "expérience marquante",
+      "imprévu"
+    ],
+    "audio_source": "RFI — Journal en français facile (0.9x speed, Clip 4)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Votre vol a été annulé à cause d'une grève. Racontez votre mésaventure sur un forum de voyageurs et expliquez comment vous vous en êtes sorti."
+    },
+    "speaking_topic": "Le tourisme de masse",
+    "cold_start_prompt": "Faut-il limiter le nombre de touristes dans les villes très célèbres ?"
+  },
+  {
+    "day": "D19",
+    "week": 3,
+    "unit": "Unit 9 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Imparfait Formation (nous stem + -ais/-ait/-ions/-aient) & PC vs. Imparfait Contrast. Eliminate literary passé simple ('je cuisinai').",
+    "connectors": [
+      "Autrefois",
+      "Pendant que",
+      "Quand",
+      "Alors que",
+      "À l'époque"
+    ],
+    "vocab": [
+      "enfance",
+      "études",
+      "université",
+      "diplôme",
+      "carrière",
+      "évoluer",
+      "surmonter une difficulté",
+      "réussir un examen",
+      "échouer"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 1)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Racontez une difficulté importante que vous avez surmontée durant vos études ou votre carrière et ce que vous en avez appris."
+    },
+    "speaking_topic": "L'éducation et l'évolution de la société",
+    "cold_start_prompt": "La vie était-elle plus simple il y a trente ans ?"
+  },
+  {
+    "day": "D20",
+    "week": 3,
+    "unit": "Unit 9 — Day B + Weekend Mock",
+    "is_weekend": true,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Full Past-Tense Narration Drill: Background/habit (Imparfait) vs. sudden action (Passé Composé).",
+    "connectors": [
+      "Autrefois",
+      "Pendant que",
+      "Soudain",
+      "Finalement"
+    ],
+    "vocab": [
+      "enfance",
+      "études",
+      "université",
+      "diplôme",
+      "carrière",
+      "évoluer",
+      "surmonter une difficulté",
+      "réussir un examen",
+      "échouer"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 2)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Décrivez un souvenir d'école qui vous a marqué et expliquez comment l'éducation a changé depuis votre enfance."
+    },
+    "speaking_topic": "Les diplômes vs. l'expérience pratique",
+    "cold_start_prompt": "Les diplômes universitaires sont-ils toujours indispensables pour réussir ? [SAT PM: 1h iTalki + 3.5h Mock]"
+  },
+  {
+    "day": "D21",
+    "week": 3,
+    "unit": "WEEK 3 CLEARANCE GATE",
+    "is_weekend": true,
+    "is_gate": true,
+    "recovery_pm": false,
+    "grammar_rule": "WEEK 3 GATE: 135-word past narrative with ≥5 PC (incl. 2 être/reflexive) + ≥5 Imparfait verbs at ≥85% accuracy.",
+    "connectors": [
+      "Autrefois",
+      "Pendant que",
+      "Tout à coup",
+      "Finalement"
+    ],
+    "vocab": [
+      "Review all Week 3 JSON Flashcards (Units 7–9)"
+    ],
+    "audio_source": "Unseen 90-sec clip from RFI — Journal en français facile (1.0x)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "GATE EXAM: Unseen Task 2 past-tense narrative generated by AI."
+    },
+    "speaking_topic": "Week 3 Gate Monologue (2.5 min cold)",
+    "cold_start_prompt": "GATE EXAM: Unseen Week 3 Task 3 prompt. [SUN PM: Error-Log Surgery + Next-Week Prep]"
+  },
+  {
+    "day": "D22",
+    "week": 4,
+    "unit": "Unit 10 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Futur Proche vs. Futur Simple. Irregular stems (ser-, aur-, ir-, fer-, pourr-, devr-, voudr-, viendr-, verr-).",
+    "connectors": [
+      "À l'avenir",
+      "D'ici quelques années",
+      "Bientôt",
+      "Dès que"
+    ],
+    "vocab": [
+      "environnement",
+      "empreinte carbone",
+      "réduire",
+      "augmenter",
+      "pollution",
+      "énergie renouvelable",
+      "recyclage",
+      "protéger",
+      "piste cyclable"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 3)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Proposez sur le site de votre mairie des mesures écologiques concrètes pour rendre votre ville plus verte d'ici 2030."
+    },
+    "speaking_topic": "L'environnement et les villes du futur",
+    "cold_start_prompt": "Les gouvernements devraient-ils interdire les voitures dans les centres-villes ?"
+  },
+  {
+    "day": "D23",
+    "week": 4,
+    "unit": "Unit 10 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Mixed Tense Drill (Present + Past + Future). Clean 'dès que + futur simple'.",
+    "connectors": [
+      "À l'avenir",
+      "D'ici quelques années",
+      "Bientôt",
+      "Dès que"
+    ],
+    "vocab": [
+      "environnement",
+      "empreinte carbone",
+      "réduire",
+      "augmenter",
+      "pollution",
+      "énergie renouvelable",
+      "recyclage",
+      "protéger",
+      "piste cyclable"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 4)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Comment imaginez-vous les transports et le travail dans vingt ans ? Rédigez un court article d'opinion."
+    },
+    "speaking_topic": "La responsabilité écologique",
+    "cold_start_prompt": "La protection de l'environnement dépend-elle surtout des citoyens ou des gouvernements ?"
+  },
+  {
+    "day": "D24",
+    "week": 4,
+    "unit": "Unit 11 — Day A (Acquisition)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Time & Place Prepositions: depuis vs. pendant vs. pour; en/au/aux (countries); chez (people/pros) vs. à. Eliminate 'à Espagne / à le dentiste'.",
+    "connectors": [
+      "Grâce à",
+      "À cause de",
+      "En raison de",
+      "Afin de + inf."
+    ],
+    "vocab": [
+      "intégration",
+      "immigration",
+      "communauté",
+      "langue étrangère",
+      "s'adapter",
+      "culture",
+      "marché du travail",
+      "opportunité",
+      "obtenir"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 5)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Écrivez un guide de conseils pour les nouveaux arrivants qui souhaitent s'intégrer rapidement au Canada."
+    },
+    "speaking_topic": "L'expatriation et l'apprentissage des langues",
+    "cold_start_prompt": "Quels sont les principaux avantages et défis de vivre dans un pays étranger ?"
+  },
+  {
+    "day": "D25",
+    "week": 4,
+    "unit": "Unit 11 — Day B (Speed & Pressure)",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Preposition + Connector Sprint (depuis + présent, grâce à, à cause de, afin de + inf.).",
+    "connectors": [
+      "Grâce à",
+      "À cause de",
+      "En raison de",
+      "Afin de + inf."
+    ],
+    "vocab": [
+      "intégration",
+      "immigration",
+      "communauté",
+      "langue étrangère",
+      "s'adapter",
+      "culture",
+      "marché du travail",
+      "opportunité",
+      "obtenir"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 6)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "Expliquez sur un forum pourquoi apprendre une nouvelle langue à l'âge adulte est un atout professionnel."
+    },
+    "speaking_topic": "Le bilinguisme et la culture",
+    "cold_start_prompt": "Faut-il obliger les écoles à enseigner deux langues étrangères dès le primaire ?"
+  },
+  {
+    "day": "D26",
+    "week": 4,
+    "unit": "Unit 12 — Synthesis Sprint",
+    "is_weekend": false,
+    "is_gate": false,
+    "recovery_pm": false,
+    "grammar_rule": "Spelling & Homophone Traps: mois/moins, temps, appartement, souvenir, visiter (places) vs. rendre visite à (people), excité (false friend).",
+    "connectors": [
+      "En résumé",
+      "En conclusion",
+      "Selon moi",
+      "À mon avis"
+    ],
+    "vocab": [
+      "équilibre vie pro/perso",
+      "tenir compte de",
+      "perdre espoir",
+      "commettre une erreur",
+      "soulever des questions",
+      "jouer un rôle majeur",
+      "permis de conduire"
+    ],
+    "audio_source": "RFI — Journal en français facile (1.0x speed, Clip 7)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "SPRINT: Write Task 1 (60-120w) + Task 2 (120-150w) back-to-back in 35 minutes on unseen Phase 1 themes."
+    },
+    "speaking_topic": "Phase 1 Mixed Synthesis",
+    "cold_start_prompt": "Two consecutive 3-minute cold-start Task 3 monologues on unseen Phase 1 topics."
+  },
+  {
+    "day": "D27",
+    "week": 4,
+    "unit": "END-OF-PHASE 1 MEGA EXAM",
+    "is_weekend": true,
+    "is_gate": true,
+    "recovery_pm": false,
+    "grammar_rule": "MEGA EXAM (100% AI-Generated Unseen): Listening (30m), Reading (35m), Writing (45m: T1+T2), Speaking (15m: 2x T3 + Q&A).",
+    "connectors": [
+      "All Phase 1 Connectors"
+    ],
+    "vocab": [
+      "All Phase 1 Vocabulary"
+    ],
+    "audio_source": "3 Unseen AI-Generated / RFI Listening Clips",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "MEGA EXAM: Unseen Task 1 (60-120w) + Unseen Task 2 (120-150w) in 45 min total."
+    },
+    "speaking_topic": "MEGA EXAM: 2 Unseen Task 3 Monologues + Q&A",
+    "cold_start_prompt": "SAT PM: 1h iTalki (Official Speaking Grade) + Full Mega Exam Grading & Autopsy."
+  },
+  {
+    "day": "D28",
+    "week": 4,
+    "unit": "PHASE 2 RE-ALLOCATION & RECOVERY",
+    "is_weekend": true,
+    "is_gate": true,
+    "recovery_pm": true,
+    "grammar_rule": "Run Phase 2 Time Re-Allocation Matrix in Blue Book. Target: ≥75% overall, no skill <70%, ≥90% core verbs.",
+    "connectors": [
+      "Audit Error Log"
+    ],
+    "vocab": [
+      "Archive Mastered Flashcards"
+    ],
+    "audio_source": "Preview Phase 2 Audio (InnerFrench Ep. 40+ / Easy French)",
+    "writing_task": {
+      "type": "Task 2",
+      "min_words": 120,
+      "max_words": 150,
+      "prompt": "No new write. Review Mega Exam Writing corrections and lock Phase 2 hour splits."
+    },
+    "speaking_topic": "Phase 1 Debrief & Phase 2 Setup",
+    "cold_start_prompt": "SUN PM 3:00–6:00 PM: MANDATORY RECOVERY BLOCK — OFF. Phase 2 starts tomorrow."
+  }
+]
